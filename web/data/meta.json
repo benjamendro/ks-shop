@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T02:07:18+03:00",
+  "generated_at": "2026-12-03T07:19:12+03:00",
   "timezone": "Asia/Amman",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source": "https://www.over.org.il/api/prices",
   "source_law": "https://www.gov.il/he/pages/cpfta_prices_regulations",
   "attribution": "המחירים לפי קובצי שקיפות המחירים שהרשתות מפרסמות, דרך גרסאות לעם (over.org.il). מחיר מדף; מבצעים מוצגים בנפרד ואינם מקוזזים אוטומטית.",
   "city": "קריית שמונה",
-  "n_products": 36852,
+  "n_products": 36881,
   "n_tofu": 31,
   "stores": [
     {
@@ -20,10 +20,10 @@
       "kind": "supermarket",
       "nearby": false,
       "color": "#1f7a4d",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 06:00",
-      "n_items": 13094,
-      "n_promos": 2694
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 00:10",
+      "n_items": 13106,
+      "n_promos": 2764
     },
     {
       "id": "cerberus:yohananof:39",
@@ -36,10 +36,10 @@
       "kind": "supermarket",
       "nearby": false,
       "color": "#c45c26",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 00:40",
-      "n_items": 10087,
-      "n_promos": 1441
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 00:40",
+      "n_items": 10104,
+      "n_promos": 1470
     },
     {
       "id": "carrefour:carrefour:129",
@@ -52,10 +52,10 @@
       "kind": "supermarket",
       "nearby": false,
       "color": "#184fa2",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 05:10",
-      "n_items": 9382,
-      "n_promos": 1685
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 05:10",
+      "n_items": 9387,
+      "n_promos": 1679
     },
     {
       "id": "bina:supersapir:22",
@@ -68,10 +68,10 @@
       "kind": "supermarket",
       "nearby": false,
       "color": "#0f7a8a",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 05:32",
-      "n_items": 7882,
-      "n_promos": 1133
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 05:36",
+      "n_items": 7891,
+      "n_promos": 1152
     },
     {
       "id": "shufersal:shufersal:97",
@@ -84,10 +84,10 @@
       "kind": "supermarket",
       "nearby": false,
       "color": "#d12c2c",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 03:00",
-      "n_items": 8072,
-      "n_promos": 1519
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 03:18",
+      "n_items": 8075,
+      "n_promos": 1533
     },
     {
       "id": "shufersal:shufersal:250",
@@ -100,10 +100,10 @@
       "kind": "supermarket",
       "nearby": false,
       "color": "#9b1c1c",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 03:00",
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 03:18",
       "n_items": 7641,
-      "n_promos": 1486
+      "n_promos": 1498
     },
     {
       "id": "superpharm:superpharm:192",
@@ -116,10 +116,10 @@
       "kind": "pharmacy",
       "nearby": false,
       "color": "#0b6e4f",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 07:12",
-      "n_items": 8213,
-      "n_promos": 874
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 07:07",
+      "n_items": 8257,
+      "n_promos": 878
     },
     {
       "id": "superpharm:superpharm:42",
@@ -132,10 +132,10 @@
       "kind": "pharmacy",
       "nearby": false,
       "color": "#0b6e4f",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 07:00",
-      "n_items": 7561,
-      "n_promos": 790
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 07:02",
+      "n_items": 7586,
+      "n_promos": 784
     },
     {
       "id": "shufersal:shufersal:657",
@@ -148,10 +148,10 @@
       "kind": "pharmacy",
       "nearby": false,
       "color": "#6b2d5b",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 03:00",
-      "n_items": 3914,
-      "n_promos": 586
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 03:18",
+      "n_items": 3871,
+      "n_promos": 797
     },
     {
       "id": "cerberus:paz_bo:313",
@@ -164,9 +164,9 @@
       "kind": "convenience",
       "nearby": false,
       "color": "#f0a202",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 00:20",
-      "n_items": 1938,
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 00:20",
+      "n_items": 1945,
       "n_promos": 786
     },
     {
@@ -180,9 +180,9 @@
       "kind": "convenience",
       "nearby": true,
       "color": "#e07a3d",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 00:25",
-      "n_items": 1891,
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 00:25",
+      "n_items": 1805,
       "n_promos": 333
     },
     {
@@ -196,9 +196,9 @@
       "kind": "convenience",
       "nearby": true,
       "color": "#f0a202",
-      "as_of": "2026-12-01",
-      "file_time": "2026-12-01 00:25",
-      "n_items": 1658,
+      "as_of": "2026-12-02",
+      "file_time": "2026-12-02 00:25",
+      "n_items": 1661,
       "n_promos": 737
     }
   ],
